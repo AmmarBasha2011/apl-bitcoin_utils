@@ -1,20 +1,20 @@
 {
-  "name": "bitcoin_utils",
-  "package": "bitcoin-utils",
-  "version": "1.0.0",
-  "title": "مكتبة bitcoin_utils — مكتبة bitcoinutils للغة APL للغة APL",
-  "description": "مكتبة bitcoinutils للغة APL. كلمات عربية للغة APL تلف حزمة bitcoinutils.",
-  "entry": "bitcoin_utils_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bitcoin-utils"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bitcoin_utils"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bitcoin_utils"
+ "name": "bitcoin_utils",
+ "package": "bitcoin-utils",
+ "version": "1.0.0",
+ "title": "مكتبة bitcoin_utils للغة APL",
+ "description": "مكتبة bitcoinutils للغة APL. كلمات عربية للغة APL تلف حزمة bitcoinutils.",
+ "entry": "bitcoin_utils_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bitcoin-utils"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bitcoin_utils"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bitcoin_utils"
 }
